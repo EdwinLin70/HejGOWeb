@@ -1,0 +1,5 @@
+{
+  "name": "HejGO!",
+  "description": "A pixel-art adventure game that generates educational content from your PDF files using the Gemini API. Explore rooms, talk to NPCs, and test your knowledge in a fun, retro-style world.",
+  "requestFramePermissions": []
+}
